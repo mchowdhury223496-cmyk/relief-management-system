@@ -1,0 +1,17 @@
+## This is NOT a Python requirements file
+
+# This repository is a Node.js + React project. Use `npm` (or `yarn`) to
+# install dependencies rather than `pip`.
+#
+# To install backend dependencies:
+#   cd backend
+#   npm install
+#
+# To install frontend dependencies:
+#   cd frontend
+#   npm install
+#
+# If you intended to install Python packages, create a file named
+# `requirements.txt` (or similar) listing Python packages, one per line.
+
+
